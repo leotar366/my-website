@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact FONZY | Premium Fast Food</title>
+    <meta name="description" content="Reserve a table, place an order, or get in touch with FONZY Diner." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="page-transition">
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="brand"><img src="logo.svg" alt="FONZY Diner logo" /></a>
+        <nav class="main-nav" id="mainNav">
+          <a href="about.html">About</a>
+          <a href="menu.html">Menu</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+      </div>
+    </header>
+
+    <main class="page-shell">
+      <section class="container contact-grid contact-page-grid">
+        <div class="contact-card">
+          <p class="section-label">Contact us</p>
+          <h3>Visit FONZY Diner</h3>
+          <p>Rue de la Paix, Casablanca</p>
+          <p>Open daily • 11:00 AM to 1:00 AM</p>
+          <p><strong>Phone:</strong> <a href="tel:+212600000000">+212 600 000 000</a></p>
+          <p><strong>Email:</strong> <a href="mailto:hello@fonzydiner.com">hello@fonzydiner.com</a></p>
+          <p><strong>Instagram:</strong> <a href="https://www.instagram.com/fonzy_diner/" target="_blank" rel="noreferrer">@fonzy_diner</a></p>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <label for="name">Full name</label>
+          <input type="text" id="name" name="name" required placeholder="Your name" />
+          <label for="email">Email address</label>
+          <input type="email" id="email" name="email" required placeholder="you@example.com" />
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required placeholder="Tell us about your reservation or order"></textarea>
+          <button type="submit" class="btn btn-primary">Send message</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© 2026 FONZY Diner</p>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="menu.html">Menu</a>
+          <a href="gallery.html">Gallery</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
